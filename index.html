@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mini Photo Editor</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="editor">
+      <section class="panel controls">
+        <p class="eyebrow">HTML · CSS · JAVASCRIPT</p>
+        <h1>Mini Photo Editor</h1>
+        <p class="intro">Upload a photo, make a few edits, then download it.</p>
+        <label class="upload-button" for="image-upload">Choose a photo</label>
+        <input id="image-upload" type="file" accept="image/*" />
+        <div class="edit-controls">
+          <label>Brightness <output id="brightness-value">100%</output><input id="brightness" type="range" min="0" max="200" value="100" disabled /></label>
+          <label>Contrast <output id="contrast-value">100%</output><input id="contrast" type="range" min="0" max="200" value="100" disabled /></label>
+          <label>Saturation <output id="saturation-value">100%</output><input id="saturation" type="range" min="0" max="200" value="100" disabled /></label>
+          <label>Blur <output id="blur-value">0px</output><input id="blur" type="range" min="0" max="10" value="0" disabled /></label>
+        </div>
+        <div class="actions">
+          <button id="rotate-button" type="button" disabled>Rotate 90°</button>
+          <button id="reset-button" type="button" class="secondary" disabled>Reset</button>
+          <button id="download-button" type="button" disabled>Download PNG</button>
+        </div>
+      </section>
+      <section class="panel preview-panel">
+        <div id="empty-state" class="empty-state">Your photo preview will appear here.</div>
+        <div id="image-area" class="image-area" hidden><img id="preview" alt="Your editable photo" /></div>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
